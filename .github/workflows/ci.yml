@@ -57,6 +57,9 @@ jobs:
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Dependency Audit
+        run: pnpm audit --audit-level moderate
+
       - name: Validate Docker dependency stage
         run: docker build --target deps .
 
