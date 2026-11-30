@@ -45,7 +45,7 @@
     "pg": "^8.22.0",
     "postgres": "^3.4.9",
     "react": "19.2.8",
-    "react-dom": "19.2.7",
+    "react-dom": "19.2.8",
     "server-only": "^0.0.1",
     "tailwind-merge": "^3.6.0",
     "tailwindcss-animate": "^1.0.7",
