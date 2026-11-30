@@ -2,7 +2,9 @@ import { NextRequest } from "next/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const ssoMocks = vi.hoisted(() => ({
-  requestSsoEndpoint: vi.fn(async () => new Response(null, { status: 204 })),
+  requestSsoEndpoint: vi.fn<typeof import("@/lib/sso-endpoint-guard").requestSsoEndpoint>(
+    async () => new Response(null, { status: 204 })
+  ),
   generateSSOAuthUrl: vi.fn(() => "https://idp.example.com/auth?state=generated-state"),
   resolveSSOEndpoints: vi.fn(() => ({
     authorizationUrl: "https://idp.example.com/auth",
