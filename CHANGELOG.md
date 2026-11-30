@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 This project follows [Conventional Commits](https://www.conventionalcommits.org/) and uses [Release Please](https://github.com/googleapis/release-please) to manage release pull requests and changelog updates.
 
+## [1.24.1](https://github.com/I-am-PUID-0/traefik-proxy-admin/compare/v1.24.0...v1.24.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** patch audited dependencies and enforce CI audit ([eb67ad2](https://github.com/I-am-PUID-0/traefik-proxy-admin/commit/eb67ad246a3ca32e2e5eb6c9e9c65580cad60cbc))
+* **domains:** sort domain lists by hostname ([2c606f8](https://github.com/I-am-PUID-0/traefik-proxy-admin/commit/2c606f8ba3a8db938a5eaa0c89adb8130495c28b))
+
 ## [1.24.0](https://github.com/I-am-PUID-0/traefik-proxy-admin/compare/v1.23.0...v1.24.0) (2026-07-31)
 
 
