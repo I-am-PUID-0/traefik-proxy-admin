@@ -44,7 +44,11 @@ export class DomainService {
       })
     );
 
-    return domainsWithServiceCount;
+    return domainsWithServiceCount.sort(
+      (a, b) =>
+        a.domain.localeCompare(b.domain, "en", { sensitivity: "base" }) ||
+        a.domain.localeCompare(b.domain, "en")
+    );
   }
 
   static async getDomainById(id: string): Promise<DomainResponse | null> {

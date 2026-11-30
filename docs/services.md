@@ -35,6 +35,8 @@ Domains define reusable base domains, certificate resolver settings, and wildcar
 
 Use the Domains page to manage domain records before creating services that should share certificate behavior or default routing settings.
 
+The Domains page and service form list domains alphabetically by hostname, ignoring case. The configured default domain remains selected when creating a service.
+
 ## Middlewares
 
 Service middlewares are stored as Traefik middleware references such as:
